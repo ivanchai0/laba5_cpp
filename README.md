@@ -15,6 +15,9 @@
 7) Закрыть оба файла. Вернуть количество записанных чисел.
 
 ### Тестирование
+<img width="693" height="629" alt="изображение" src="https://github.com/user-attachments/assets/987266d0-8638-4923-b870-d8d990d0abd9" />
+<img width="697" height="349" alt="изображение" src="https://github.com/user-attachments/assets/0e06cb79-5403-423e-8d16-17a0bf5046f6" />
+<img width="731" height="447" alt="изображение" src="https://github.com/user-attachments/assets/298414ea-8852-4a76-a14f-19d2ae2bb51d" />
 
 
 # Задание 2. Бинарные файлы
@@ -35,6 +38,8 @@
 8) Вывести исходную и итоговую матрицу на экран.
 
 ### Тестирование
+<img width="688" height="409" alt="изображение" src="https://github.com/user-attachments/assets/0c1d499d-77ca-4933-b048-7fc28687bcab" />
+<img width="627" height="475" alt="изображение" src="https://github.com/user-attachments/assets/ebd904d3-22e2-461c-9deb-6b938ebc34a2" />
 
 
 # Задание 3. Бинарные файлы и структуры
@@ -52,7 +57,8 @@
 8) Если хотя бы один пассажир подходит — вернуть `true`, иначе `false`.
 
 ### Тестирование
-
+<img width="685" height="667" alt="изображение" src="https://github.com/user-attachments/assets/ac87c15f-6b2c-41ec-80c3-29a8b209ad62" />
+<img width="742" height="675" alt="изображение" src="https://github.com/user-attachments/assets/1d0cb49e-2894-4b26-a5a7-778ab116a5a4" />
 
 
 # Задание 4. Текстовые файлы
@@ -70,6 +76,8 @@
 8) Вывести `max_value - min_value`.
 
 ### Тестирование
+<img width="504" height="375" alt="изображение" src="https://github.com/user-attachments/assets/e09d66d4-a19c-4004-ab01-ea6e7a2cf8b1" />
+<img width="576" height="487" alt="изображение" src="https://github.com/user-attachments/assets/07c66d33-9c45-4337-9a27-9177bbcef541" />
 
 
 # Задание 5. Текстовые файлы
@@ -87,6 +95,7 @@
 8) Вывести `min_value`.
 
 ### Тестирование
+<img width="411" height="325" alt="изображение" src="https://github.com/user-attachments/assets/32170b94-43fd-43bc-a8c9-e39c50fb5805" />
 
 
 # Задание 6. Текстовые файлы
@@ -107,6 +116,12 @@
 9) Вывести количество переписанных строк.
 
 ### Тестирование
+<img width="567" height="504" alt="изображение" src="https://github.com/user-attachments/assets/d39f88b3-f4fd-49f3-965d-39648007e475" />
+<img width="643" height="504" alt="изображение" src="https://github.com/user-attachments/assets/f25aa69c-6f1d-482f-8aa8-27dc31086df8" />
+<img width="649" height="617" alt="изображение" src="https://github.com/user-attachments/assets/4d58d3e0-8717-4c86-b64a-9f42e8f14c21" />
+
+
+
 
 
 
