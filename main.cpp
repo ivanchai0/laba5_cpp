@@ -20,7 +20,7 @@ public:
   };
 
   static int ReadInt(string prompt, int lower, int upper) {
-    int value;
+    int value = 0;
     while (true) {
       cout << prompt;
       cin >> value;
@@ -54,7 +54,7 @@ public:
   }
 
   static int ReadNonZero(string prompt) {
-    int value;
+    int value = 0;
     while (true) {
       cout << prompt;
       cin >> value;
@@ -87,7 +87,7 @@ public:
   }
 
   static float ReadFloat(string prompt, float lower) {
-    float value;
+    float value = 0;
     while (true) {
       cout << prompt;
       cin >> value;
@@ -120,7 +120,7 @@ public:
   }
 
   static string ReadLine(string prompt) {
-    string line;
+    string line = " ";
     while (true) {
       cout << prompt;
 
@@ -219,7 +219,7 @@ public:
       return;
     }
     cout << "  Содержимое " << file_name << ": ";
-    int value;
+    int value = 0;
     int shown = 0;
     while (fin.read((char*)&value, sizeof(value))) {
       cout << value << ' ';
@@ -258,7 +258,7 @@ public:
       return;
     }
     cout << "  Содержимое " << file_name << ":\n";
-    string line;
+    string line = " ";
     int index = 0;
     while (getline(fin, line)) {
       cout << "    | " << line << '\n';
@@ -322,7 +322,7 @@ public:
     }
 
     ifstream fin("task2_in.bin", ios::binary);
-    int value;
+    int value = 0;
     int index = 0;
     while (index < n * n && fin.read((char*)&value, sizeof(value))) {
       matrix[index / n][index % n] = value;
@@ -406,7 +406,7 @@ public:
     ShowTextFile("task4.txt");
 
     ifstream fin("task4.txt");
-    int value;
+    int value = 0;
     bool first = true;
     int min_value = 0;
     int max_value = 0;
@@ -439,7 +439,7 @@ public:
     ShowTextFile("task5.txt");
 
     ifstream fin("task5.txt");
-    int value;
+    int value = 0;
     bool first = true;
     int min_value = 0;
     while (fin >> value) {
@@ -481,7 +481,7 @@ public:
 
     ifstream fin("task6_in.txt");
     ofstream fout("task6_out.txt");
-    string line;
+    string line = " ";
     int written = 0;
 
     while (getline(fin, line)) {
